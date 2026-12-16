@@ -72,9 +72,17 @@ export default function DepartmentsClient({ departments }: DepartmentsClientProp
                 <p className="text-gray-600 text-sm leading-relaxed mb-6">{trans.description}</p>
               </div>
               <div>
-                <Button variant="outline" size="sm" className="border-gray-300 text-primary flex items-center">
-                  {t.departmentsPage.exploreServices} <ArrowRight className="ml-2 rtl:mr-2 rtl:ml-0 h-4 w-4" />
-                </Button>
+                {dept.id === 1 ? (
+                  <Button asChild variant="outline" size="sm" className="border-gray-300 text-primary">
+                    <Link href="/departments/orthodontics" onClick={(event) => event.stopPropagation()}>
+                      {t.departmentsPage.exploreServices} <ArrowRight className="ml-2 rtl:mr-2 rtl:ml-0 h-4 w-4" />
+                    </Link>
+                  </Button>
+                ) : (
+                  <Button variant="outline" size="sm" className="border-gray-300 text-primary flex items-center">
+                    {t.departmentsPage.exploreServices} <ArrowRight className="ml-2 rtl:mr-2 rtl:ml-0 h-4 w-4" />
+                  </Button>
+                )}
               </div>
             </div>
           );

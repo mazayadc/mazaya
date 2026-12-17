@@ -230,12 +230,18 @@ export default function OrthodonticsClient() {
           </div>
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {treatments.map((item) => (
-              <article key={item.id} id={item.id} className="rounded-xl border border-gray-200 bg-white p-6">
+              <article key={item.id} id={item.id} className="flex flex-col rounded-xl border border-gray-200 bg-white p-6">
                 <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-primary/10 font-heading text-sm font-bold text-primary">
                   {item.number}
                 </div>
                 <h3 className="font-heading text-lg font-bold text-gray-900">{item.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600">{item.body}</p>
+                <p className="mt-3 flex-1 text-sm leading-relaxed text-gray-600">{item.body}</p>
+                <button
+                  type="button"
+                  className="mt-5 inline-flex h-9 w-fit items-center rounded-md border border-gray-300 px-3 text-xs font-medium text-primary"
+                >
+                  Read more
+                </button>
               </article>
             ))}
           </div>

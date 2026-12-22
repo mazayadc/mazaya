@@ -56,6 +56,288 @@ export interface LocalBlogPost {
 
 export const LOCAL_BLOG_POSTS: LocalBlogPost[] = [
   {
+    id: 'post-childs-first-dental-visit',
+    slug: 'your-childs-first-dental-visit',
+    category: 'Pediatric Dentistry',
+    categoryAr: 'طب أسنان الأطفال',
+    tags: ['First Dental Visit', 'Pediatric Dentistry', 'Baby Teeth', 'Children’s Dentist'],
+    date: '2026-12-22',
+    author: 'Mazaya Dental Specialists',
+    authorAr: 'أخصائيو مركز مزايا لطب الأسنان',
+    readTimeEn: '6 min read',
+    readTimeAr: '6 دقائق قراءة',
+    title: {
+      en: 'Your Child’s First Dental Visit: When to Go and What to Expect',
+      ar: 'أول زيارة لطفلك لطبيب الأسنان: متى تذهب وماذا تتوقع',
+    },
+    excerpt: {
+      en: 'A child’s first dental visit is usually short and gentle. Learn when to book it, what happens during the appointment, and how to prepare your child.',
+      ar: 'غالبًا ما تكون أول زيارة لطفلك لطبيب الأسنان قصيرة ولطيفة. تعرّف على موعد حجزها، وما يحدث أثناء الفحص، وكيف تهيّئ طفلك لها.',
+    },
+    seo: {
+      keywords: [
+        'child’s first dental visit Bahrain',
+        'pediatric dentist Bahrain',
+        'baby’s first tooth dentist',
+        'children’s dentistry Isa Town',
+        'when should a child first see a dentist',
+        'أول زيارة لطبيب أسنان الأطفال في البحرين',
+        'طبيب أسنان أطفال البحرين',
+        'أول سن للطفل',
+      ],
+      metaDescriptionEn: 'Learn when to book your child’s first dental visit, what to expect and how to prepare. Visit Mazaya Dental Center, Bahrain.',
+      metaDescriptionAr: 'تعرّف على موعد حجز أول زيارة لطفلك لطبيب الأسنان، وما الذي تتوقعه، وكيف تهيّئه. راجع مركز مزايا لطب الأسنان في البحرين.',
+      seoTitleEn: 'Child’s First Dental Visit in Bahrain | Mazaya Dental Center',
+      seoTitleAr: 'أول زيارة لطفلك لطبيب الأسنان في البحرين | مركز مزايا لطب الأسنان',
+      ogTitleEn: 'Your Child’s First Dental Visit: When to Go and What to Expect',
+      ogTitleAr: 'أول زيارة لطفلك لطبيب الأسنان: متى تذهب وماذا تتوقع',
+      ogDescriptionEn: 'Learn when to book your child’s first dental visit, what to expect and how to prepare. Visit Mazaya Dental Center, Bahrain.',
+      ogDescriptionAr: 'تعرّف على موعد حجز أول زيارة لطفلك لطبيب الأسنان، وما الذي تتوقعه، وكيف تهيّئه.',
+    },
+    content: {
+      en: {
+        sections: [
+          {
+            paragraphs: [
+              'Your baby’s first tooth is a big moment. It is also your cue to think about the dentist. A child’s first dental visit is usually short and gentle, and it gives you clear answers about brushing, feeding and teething habits before problems start.',
+            ],
+          },
+          {
+            heading: 'When should your child first see a dentist?',
+            paragraphs: [
+              'Book the visit within six months of the first tooth appearing, and no later than the first birthday. This is the advice of the American Academy of Pediatric Dentistry (AAPD).',
+              'That may sound early. However, baby teeth can decay soon after they appear. They also help your child chew, speak and keep space for adult teeth.',
+              'The need is real here in Bahrain. A 2021 paper from Ministry of Health dental services cited a survey of government school students. It found that 86.8% of six-year-olds had experienced tooth decay.',
+              'Is your child already two, three or older and has never been? Please don’t feel guilty. The best time to start is now.',
+            ],
+          },
+          {
+            heading: 'What happens at your child’s first dental visit?',
+            paragraphs: [
+              'Much of the appointment is a friendly chat. The dentist may ask about your child’s health, medicines, feeding, snacks, sleep routine and brushing.',
+              'Next comes a gentle look inside the mouth. Very young children can stay on your lap. Sometimes parent and dentist sit knee to knee, with the child’s head resting on the dentist’s lap. Some crying is normal, and it does not mean the visit has failed.',
+              'The dentist will usually:',
+            ],
+            bulletPoints: [
+              'Check the teeth and gums for early signs of decay',
+              'Look at how the jaws and bite are developing',
+              'Show you how to clean your child’s teeth',
+              'Discuss thumb sucking, dummies and bottle habits',
+              'Explain your child’s risk of cavities and when to return',
+            ],
+          },
+          {
+            paragraphs: [
+              'If the risk of decay is higher, the dentist may suggest fluoride varnish. This is a protective coating painted onto the teeth in moments.',
+              'X-rays are not automatic. They are advised only when your child’s individual needs call for them.',
+            ],
+          },
+          {
+            heading: 'Turning nerves into curiosity',
+            paragraphs: [
+              'Children read our faces long before they understand our words. If you sound relaxed and interested, they are more likely to feel the same.',
+              'Start a few days before with a little pretend play. Let your child count your teeth, then count theirs. Give a favourite teddy a check-up. Read a picture book about visiting the dentist.',
+              'Keep your explanation simple: “The dentist is going to count your teeth and look at your smile.” Leave out words such as “pain” or “needle”, even in a sentence meant to reassure. And never use the dentist as a warning for not brushing.',
+              'On the day, choose a time when your child is usually rested and fed. Pack a comfort toy and a list of your questions. Praise small wins, whether that is opening wide or simply saying hello.',
+            ],
+          },
+          {
+            heading: 'How to prepare your child',
+            paragraphs: [
+              'A calm parent makes a calmer child. These small steps help:',
+            ],
+            bulletPoints: [
+              'Pick a good time. Choose a time when your child is rested and fed.',
+              'Keep words simple. Try “The dentist is going to count your teeth.”',
+              'Avoid scary words. Skip “pain”, “needle” and “don’t worry”.',
+              'Play dentist at home. Take turns counting teeth with a mirror.',
+              'Bring comfort. A favourite toy or blanket can help.',
+              'Note your questions. It is easy to forget them on the day.',
+            ],
+          },
+          {
+            paragraphs: [
+              'Never use the dentist as a threat. You want your child to see the clinic as a safe place.',
+            ],
+          },
+          {
+            heading: 'Caring for baby teeth at home',
+            paragraphs: [
+              'Brush twice a day from the first tooth, especially before bed. Use a small, soft brush and fluoride toothpaste. The American Academy of Pediatrics advises these amounts:',
+            ],
+            bulletPoints: [
+              'From the first tooth to under 3 years: a smear, the size of a grain of rice.',
+              'From 3 to 6 years: a pea-sized amount.',
+            ],
+          },
+          {
+            paragraphs: [
+              'An adult should put the paste on the brush and help with brushing. Encourage your child to spit out extra paste without rinsing.',
+              'Food habits matter too. AAPD guidance advises:',
+            ],
+            bulletPoints: [
+              'No added sugar for children under two',
+              'No juice before 12 months',
+              'No more than about 120 ml of 100% juice a day from ages one to three',
+              'No on-demand or night-time bottle or breastfeeding after 12 months',
+            ],
+          },
+          {
+            heading: 'When not to wait',
+            paragraphs: [
+              'Contact a dentist promptly if you notice white, brown or black spots on a tooth, tooth pain, bleeding or swollen gums, or a chipped or knocked tooth. For facial swelling with fever, difficulty breathing or swallowing, or a serious head injury, go to emergency care straight away.',
+              'Teething can leave your baby fussy with sore gums. It should not cause a high fever, so speak to a doctor if your baby has one.',
+            ],
+          },
+          {
+            heading: 'Book your child’s first visit in Bahrain',
+            paragraphs: [
+              'Looking for a children’s dentist in Bahrain? Mazaya Dental Center offers pedodontics (children’s dentistry) and is open seven days a week. Call +973 17777234 or contact our team to arrange a gentle first check-up.',
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: 'Do baby teeth matter if they fall out anyway?',
+            answer: 'Yes. Decay can cause pain and infection, and losing a baby tooth too early can affect the space for adult teeth.',
+          },
+          {
+            question: 'What if my child won’t open their mouth?',
+            answer: 'That’s common. The dentist can go slowly, check what is possible and try again at another visit.',
+          },
+          {
+            question: 'How often should my child have a check-up?',
+            answer: 'Every six months is typical. Your dentist may suggest a different gap based on your child’s risk of decay.',
+          },
+          {
+            question: 'Will my child need dental X-rays at their first visit?',
+            answer: 'Usually not. Dental X-rays are not a routine part of every first visit. Your dentist may recommend one if there is a specific reason, such as a tooth injury, suspected decay or an area that can’t be seen clearly during the examination.',
+          },
+        ],
+      },
+      ar: {
+        sections: [
+          {
+            paragraphs: [
+              'ظهور أول سن لطفلك لحظة كبيرة. وهي أيضًا إشارة للتفكير في زيارة طبيب الأسنان. غالبًا ما تكون أول زيارة لطفلك قصيرة ولطيفة، وتعطيك إجابات واضحة عن تنظيف الأسنان والتغذية وعادات التسنين قبل أن تبدأ المشكلات.',
+            ],
+          },
+          {
+            heading: 'متى يجب أن يزور طفلك طبيب الأسنان لأول مرة؟',
+            paragraphs: [
+              'احجز الزيارة خلال ستة أشهر من ظهور أول سن، وفي موعد لا يتجاوز عيد الميلاد الأول. هذه هي توصية الأكاديمية الأمريكية لطب أسنان الأطفال (AAPD).',
+              'قد يبدو ذلك مبكرًا. لكن أسنان الحليب قد تتسوّس بعد ظهورها بوقت قصير. وهي أيضًا تساعد طفلك على المضغ والكلام، وتحافظ على المساحة لأسنان البالغين.',
+              'الحاجة حقيقية هنا في البحرين. استشهدت ورقة بحثية صادرة عام 2021 عن خدمات طب الأسنان في وزارة الصحة بمسح لطلاب المدارس الحكومية، ووجدت أن 86.8% من الأطفال في سن السادسة كانوا قد أصيبوا بتسوّس الأسنان.',
+              'هل طفلك في سن الثانية أو الثالثة أو أكبر ولم يزر طبيب الأسنان من قبل؟ لا تشعر بالذنب. أفضل وقت للبدء هو الآن.',
+            ],
+          },
+          {
+            heading: 'ماذا يحدث في أول زيارة لطفلك لطبيب الأسنان؟',
+            paragraphs: [
+              'جزء كبير من الموعد حديث ودّي. قد يسأل الطبيب عن صحة طفلك والأدوية والتغذية والوجبات الخفيفة وروتين النوم وتنظيف الأسنان.',
+              'ثم يأتي فحص لطيف داخل الفم. يمكن للأطفال الصغار جدًا البقاء في حضنك. وأحيانًا يجلس ولي الأمر والطبيب وجهًا لوجه، ورأس الطفل مستند على حضن الطبيب. بعض البكاء أمر طبيعي، ولا يعني أن الزيارة فشلت.',
+              'عادةً ما يقوم الطبيب بما يلي:',
+            ],
+            bulletPoints: [
+              'فحص الأسنان واللثة بحثًا عن علامات مبكرة للتسوّس',
+              'النظر في كيفية نمو الفكين والإطباق',
+              'أن يوضح لك كيف تنظّف أسنان طفلك',
+              'مناقشة مصّ الإبهام واللهاية وعادات الرضاعة بالزجاجة',
+              'شرح خطر التسوّس لدى طفلك ومتى يعود للفحص',
+            ],
+          },
+          {
+            paragraphs: [
+              'إذا كان خطر التسوّس أعلى، فقد يقترح الطبيب طلاء الفلورايد. وهو طبقة واقية تُدهن على الأسنان في لحظات.',
+              'صور الأشعة ليست تلقائية. يُنصح بها فقط عندما تستدعي حاجة طفلك الفردية ذلك.',
+            ],
+          },
+          {
+            heading: 'تحويل القلق إلى فضول',
+            paragraphs: [
+              'يقرأ الأطفال وجوهنا قبل أن يفهموا كلماتنا بوقت طويل. إذا بدا صوتك هادئًا ومهتمًا، فمن الأرجح أن يشعروا بالمثل.',
+              'ابدأ قبل الزيارة بأيام قليلة بلعب تمثيلي بسيط. دع طفلك يعدّ أسنانك ثم يعدّ أسنانه. افحص دمية محببة. واقرأ كتابًا مصورًا عن زيارة طبيب الأسنان.',
+              'اجعل الشرح بسيطًا: «سيعدّ طبيب الأسنان أسنانك وينظر إلى ابتسامتك». تجنّب كلمات مثل «ألم» أو «إبرة»، حتى في جملة يُقصد بها الطمأنة. ولا تستخدم طبيب الأسنان أبدًا كتحذير إذا لم ينظّف طفلك أسنانه.',
+              'في يوم الزيارة، اختر وقتًا يكون فيه طفلك عادةً مرتاحًا وشبعانًا. خذ لعبة مريحة وقائمة بأسئلتك. وامدح النجاحات الصغيرة، سواء كان فتح الفم أو مجرد إلقاء التحية.',
+            ],
+          },
+          {
+            heading: 'كيف تهيّئ طفلك',
+            paragraphs: [
+              'هدوء ولي الأمر يساعد على هدوء الطفل. هذه الخطوات الصغيرة تفيد:',
+            ],
+            bulletPoints: [
+              'اختر وقتًا مناسبًا. اختر وقتًا يكون فيه طفلك مرتاحًا وشبعانًا.',
+              'اجعل الكلمات بسيطة. جرّب: «سيعدّ طبيب الأسنان أسنانك».',
+              'تجنّب الكلمات المخيفة. لا تقل «ألم» أو «إبرة» أو «لا تقلق».',
+              'العب دور طبيب الأسنان في المنزل. تناوبا على عدّ الأسنان أمام المرآة.',
+              'أحضر ما يطمئنه. لعبة أو بطانية محببة قد تساعد.',
+              'دوّن أسئلتك. من السهل نسيانها في يوم الزيارة.',
+            ],
+          },
+          {
+            paragraphs: [
+              'لا تستخدم طبيب الأسنان أبدًا كتهديد. تريد أن يرى طفلك العيادة مكانًا آمنًا.',
+            ],
+          },
+          {
+            heading: 'العناية بأسنان الحليب في المنزل',
+            paragraphs: [
+              'نظّف الأسنان مرتين يوميًا منذ ظهور أول سن، خاصة قبل النوم. استخدم فرشاة صغيرة وناعمة ومعجونًا يحتوي على الفلورايد. تنصح الأكاديمية الأمريكية لطب الأطفال بهذه الكميات:',
+            ],
+            bulletPoints: [
+              'من أول سن حتى ما دون 3 سنوات: طبقة رقيقة بحجم حبة الأرز.',
+              'من 3 إلى 6 سنوات: كمية بحجم حبة البازلاء.',
+            ],
+          },
+          {
+            paragraphs: [
+              'ينبغي أن يضع شخص بالغ المعجون على الفرشاة ويساعد في التنظيف. شجّع طفلك على بصق المعجون الزائد من دون مضمضة.',
+              'عادات الطعام مهمة أيضًا. توصي إرشادات الأكاديمية الأمريكية لطب أسنان الأطفال بما يلي:',
+            ],
+            bulletPoints: [
+              'عدم إضافة السكر للأطفال دون سن الثانية',
+              'عدم إعطاء العصير قبل عمر 12 شهرًا',
+              'عدم تجاوز نحو 120 مل من العصير الطبيعي 100% يوميًا من عمر سنة إلى ثلاث سنوات',
+              'عدم الرضاعة عند الطلب أو ليلًا بالزجاجة أو طبيعيًا بعد عمر 12 شهرًا',
+            ],
+          },
+          {
+            heading: 'متى لا تنتظر',
+            paragraphs: [
+              'تواصل مع طبيب الأسنان سريعًا إذا لاحظت بقعًا بيضاء أو بنية أو سوداء على سن، أو ألمًا في الأسنان، أو نزيفًا أو تورّمًا في اللثة، أو سنًا مكسورة أو مخلوعة. وإذا ظهر تورّم في الوجه مع حمّى، أو صعوبة في التنفّس أو البلع، أو إصابة خطيرة في الرأس، فتوجّه إلى رعاية الطوارئ فورًا.',
+              'قد يجعل التسنين طفلك منزعجًا مع ألم في اللثة. لكنه لا ينبغي أن يسبب حمّى مرتفعة، لذا تحدّث إلى الطبيب إذا أصيب طفلك بها.',
+            ],
+          },
+          {
+            heading: 'احجز أول زيارة لطفلك في البحرين',
+            paragraphs: [
+              'هل تبحث عن طبيب أسنان للأطفال في البحرين؟ يقدّم مركز مزايا لطب الأسنان خدمات طب أسنان الأطفال، وهو مفتوح سبعة أيام في الأسبوع. اتصل على الرقم ‎+973 17777234‎ أو تواصل مع فريقنا لحجز فحص أول لطيف.',
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: 'هل أسنان الحليب مهمة إذا كانت ستسقط على أي حال؟',
+            answer: 'نعم. قد يسبب التسوّس ألمًا وعدوى، وفقدان سن الحليب مبكرًا قد يؤثر على المساحة المخصّصة لأسنان البالغين.',
+          },
+          {
+            question: 'ماذا لو رفض طفلي فتح فمه؟',
+            answer: 'هذا شائع. يمكن للطبيب أن يتقدّم ببطء، ويفحص ما يمكن فحصه، ويعيد المحاولة في زيارة أخرى.',
+          },
+          {
+            question: 'كم مرة يجب أن يخضع طفلي لفحص الأسنان؟',
+            answer: 'كل ستة أشهر هو المعتاد. وقد يقترح طبيب الأسنان فترة مختلفة بحسب خطر التسوّس لدى طفلك.',
+          },
+          {
+            question: 'هل سيحتاج طفلي إلى صور أشعة في الزيارة الأولى؟',
+            answer: 'عادةً لا. صور الأشعة ليست جزءًا روتينيًا من كل زيارة أولى. وقد يوصي الطبيب بها إذا وُجد سبب محدّد، مثل إصابة في السن، أو اشتباه في التسوّس، أو منطقة لا يمكن رؤيتها بوضوح أثناء الفحص.',
+          },
+        ],
+      },
+    },
+  },
+  {
     id: 'post-gums-bleed-when-brushing',
     slug: 'why-gums-bleed-when-brushing-without-pain',
     category: 'Dental Health',

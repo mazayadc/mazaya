@@ -32,7 +32,7 @@ export default function LocalBlogClient({ post }: LocalBlogClientProps) {
     excerpt,
     ...content.sections.flatMap(s => [s.heading || '', ...s.paragraphs, ...(s.bulletPoints || [])]),
     ...(content.faqs || []).flatMap(f => [f.question, f.answer])
-  ].filter(Boolean).join('. ');
+  ].filter(Boolean).map(stripMarkdownLinks).join('. ');
 
   return (
     <article className="min-h-screen bg-gradient-to-b from-gray-50 via-white to-gray-50 py-12 md:py-20">
@@ -154,7 +154,7 @@ export default function LocalBlogClient({ post }: LocalBlogClientProps) {
                   )}
                   {section.paragraphs.map((para, pIdx) => (
                     <p key={pIdx} className="text-gray-700 leading-[1.85] text-base md:text-lg">
-                      {para}
+                      {renderLinkedText(para)}
                     </p>
                   ))}
                   {section.bulletPoints && section.bulletPoints.length > 0 && (
@@ -162,7 +162,7 @@ export default function LocalBlogClient({ post }: LocalBlogClientProps) {
                       {section.bulletPoints.map((point, bIdx) => (
                         <li key={bIdx} className="flex items-start gap-3 text-gray-800 text-base">
                           <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
-                          <span className="leading-relaxed">{point}</span>
+                          <span className="leading-relaxed">{renderLinkedText(point)}</span>
                         </li>
                       ))}
                     </ul>
@@ -240,6 +240,31 @@ export default function LocalBlogClient({ post }: LocalBlogClientProps) {
   );
 }
 
+function stripMarkdownLinks(text: string) {
+  return text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+}
+
+function renderLinkedText(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, index) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (!match) return <React.Fragment key={index}>{part}</React.Fragment>;
+
+    const [, label, href] = match;
+    const external = /^https?:\/\//.test(href) && !href.includes('mazayadc.com');
+    return (
+      <a
+        key={index}
+        href={href}
+        className="font-medium text-emerald-700 underline underline-offset-2 hover:text-emerald-800"
+        {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+      >
+        {label}
+      </a>
+    );
+  });
+}
+
 /* ─── Interactive FAQ Accordion ─── */
 function FAQSection({ faqs, isAr }: { faqs: { question: string; answer: string }[]; isAr: boolean }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -287,7 +312,7 @@ function FAQSection({ faqs, isAr }: { faqs: { question: string; answer: string }
                 <div className="px-5 md:px-6 pb-5 md:pb-6 pt-0">
                   <div className="h-px bg-gradient-to-r from-emerald-100 via-emerald-200 to-emerald-100 mb-4" />
                   <p className="text-gray-600 text-sm md:text-base leading-[1.8]">
-                    {faq.answer}
+                    {renderLinkedText(faq.answer)}
                   </p>
                 </div>
               </div>

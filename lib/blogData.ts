@@ -105,7 +105,7 @@ export const LOCAL_BLOG_POSTS: LocalBlogPost[] = [
           {
             heading: 'When should your child first see a dentist?',
             paragraphs: [
-              'Book the visit within six months of the first tooth appearing, and no later than the first birthday. This is the advice of the American Academy of Pediatric Dentistry (AAPD).',
+              'Book the visit within six months of the first tooth appearing, and no later than the first birthday. This is the advice of the [American Academy of Pediatric Dentistry (AAPD)](https://www.aapd.org/research/oral-health-policies--recommendations/early-childhood-caries-classifications-consequences-and-preventive-strategies/).',
               'That may sound early. However, baby teeth can decay soon after they appear. They also help your child chew, speak and keep space for adult teeth.',
               'The need is real here in Bahrain. A 2021 paper from Ministry of Health dental services cited a survey of government school students. It found that 86.8% of six-year-olds had experienced tooth decay.',
               'Is your child already two, three or older and has never been? Please don’t feel guilty. The best time to start is now.',
@@ -192,7 +192,7 @@ export const LOCAL_BLOG_POSTS: LocalBlogPost[] = [
           {
             heading: 'Book your child’s first visit in Bahrain',
             paragraphs: [
-              'Looking for a children’s dentist in Bahrain? Mazaya Dental Center offers pedodontics (children’s dentistry) and is open seven days a week. Call +973 17777234 or contact our team to arrange a gentle first check-up.',
+              'Looking for a children’s dentist in Bahrain? [Mazaya Dental Center](https://www.mazayadc.com/) offers pedodontics (children’s dentistry) and is open seven days a week. Call +973 17777234 or [contact our team](https://www.mazayadc.com/contact) to arrange a gentle first check-up.',
             ],
           },
         ],
@@ -225,7 +225,7 @@ export const LOCAL_BLOG_POSTS: LocalBlogPost[] = [
           {
             heading: 'متى يجب أن يزور طفلك طبيب الأسنان لأول مرة؟',
             paragraphs: [
-              'احجز الزيارة خلال ستة أشهر من ظهور أول سن، وفي موعد لا يتجاوز عيد الميلاد الأول. هذه هي توصية الأكاديمية الأمريكية لطب أسنان الأطفال (AAPD).',
+              'احجز الزيارة خلال ستة أشهر من ظهور أول سن، وفي موعد لا يتجاوز عيد الميلاد الأول. هذه هي توصية [الأكاديمية الأمريكية لطب أسنان الأطفال (AAPD)](https://www.aapd.org/research/oral-health-policies--recommendations/early-childhood-caries-classifications-consequences-and-preventive-strategies/).',
               'قد يبدو ذلك مبكرًا. لكن أسنان الحليب قد تتسوّس بعد ظهورها بوقت قصير. وهي أيضًا تساعد طفلك على المضغ والكلام، وتحافظ على المساحة لأسنان البالغين.',
               'الحاجة حقيقية هنا في البحرين. استشهدت ورقة بحثية صادرة عام 2021 عن خدمات طب الأسنان في وزارة الصحة بمسح لطلاب المدارس الحكومية، ووجدت أن 86.8% من الأطفال في سن السادسة كانوا قد أصيبوا بتسوّس الأسنان.',
               'هل طفلك في سن الثانية أو الثالثة أو أكبر ولم يزر طبيب الأسنان من قبل؟ لا تشعر بالذنب. أفضل وقت للبدء هو الآن.',
@@ -312,7 +312,7 @@ export const LOCAL_BLOG_POSTS: LocalBlogPost[] = [
           {
             heading: 'احجز أول زيارة لطفلك في البحرين',
             paragraphs: [
-              'هل تبحث عن طبيب أسنان للأطفال في البحرين؟ يقدّم مركز مزايا لطب الأسنان خدمات طب أسنان الأطفال، وهو مفتوح سبعة أيام في الأسبوع. اتصل على الرقم ‎+973 17777234‎ أو تواصل مع فريقنا لحجز فحص أول لطيف.',
+              'هل تبحث عن طبيب أسنان للأطفال في البحرين؟ يقدّم [مركز مزايا لطب الأسنان](https://www.mazayadc.com/) خدمات طب أسنان الأطفال، وهو مفتوح سبعة أيام في الأسبوع. اتصل على الرقم ‎+973 17777234‎ أو [تواصل مع فريقنا](https://www.mazayadc.com/contact) لحجز فحص أول لطيف.',
             ],
           },
         ],

@@ -13,6 +13,11 @@ export interface LocalBlogPost {
     en: string;
     ar: string;
   };
+  featuredImage?: {
+    src: string;
+    altEn: string;
+    altAr: string;
+  };
   excerpt: {
     en: string;
     ar: string;
@@ -69,6 +74,11 @@ export const LOCAL_BLOG_POSTS: LocalBlogPost[] = [
     title: {
       en: 'Your Child’s First Dental Visit: When to Go and What to Expect',
       ar: 'أول زيارة لطفلك لطبيب الأسنان: متى تذهب وماذا تتوقع',
+    },
+    featuredImage: {
+      src: '/blog/your-childs-first-dental-visit.jpg',
+      altEn: 'A child smiling during a first dental visit at Mazaya Dental Center',
+      altAr: 'طفل يبتسم خلال أول زيارة لطبيب الأسنان في مركز مزايا لطب الأسنان',
     },
     excerpt: {
       en: 'A child’s first dental visit is usually short and gentle. Learn when to book it, what happens during the appointment, and how to prepare your child.',

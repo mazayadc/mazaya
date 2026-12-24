@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { Clock, Phone, MapPin, CheckCircle2, BookOpen, Calendar, User, ChevronRight, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -71,6 +72,19 @@ export default function LocalBlogClient({ post }: LocalBlogClientProps) {
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900 font-heading leading-tight mb-6">
                 {title}
               </h1>
+
+              {post.featuredImage && (
+                <div className="relative mb-6 aspect-[16/9] overflow-hidden rounded-2xl border border-gray-100 shadow-sm">
+                  <Image
+                    src={post.featuredImage.src}
+                    alt={isAr ? post.featuredImage.altAr : post.featuredImage.altEn}
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 720px"
+                    className="object-cover"
+                  />
+                </div>
+              )}
 
               {/* Author & Meta Bar */}
               <div className="flex flex-wrap items-center justify-between gap-4 py-4 px-5 bg-white border border-gray-200 rounded-xl text-xs md:text-sm text-gray-600 shadow-sm">

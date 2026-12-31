@@ -60,12 +60,12 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       description: localPost.seo.metaDescriptionEn,
       keywords: localPost.seo.keywords,
       alternates: {
-        canonical: `/blog/${params.slug}/`,
+        canonical: `https://www.mazayadc.com/blog/${params.slug}`,
       },
       openGraph: {
         title: localPost.seo.ogTitleEn || localPost.seo.seoTitleEn || `${localPost.title.en} | Mazaya Dental Center`,
         description: localPost.seo.ogDescriptionEn || localPost.seo.metaDescriptionEn,
-        url: `https://mazayadc.com/blog/${params.slug}/`,
+        url: `https://www.mazayadc.com/blog/${params.slug}`,
         type: 'article',
         publishedTime: localPost.date,
         authors: [localPost.author],
@@ -84,12 +84,12 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     title: `${post.fields.title} | Mazaya Dental Center`,
     description: description,
     alternates: {
-      canonical: `/blog/${params.slug}/`,
+      canonical: `https://www.mazayadc.com/blog/${params.slug}`,
     },
     openGraph: {
       title: `${post.fields.title} | Mazaya Dental Center`,
       description: description,
-      url: `https://mazayadc.com/blog/${params.slug}/`,
+      url: `https://www.mazayadc.com/blog/${params.slug}`,
       type: 'article',
       publishedTime: post.fields.date,
       authors: [post.fields.author || 'Mazaya Dental Specialists'],
@@ -201,12 +201,12 @@ export default async function BlogDetailPage({
         "name": "Mazaya Dental Center",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://mazayadc.com/MAZAYA logo Transparent 01.png"
+          "url": "https://www.mazayadc.com/MAZAYA logo Transparent 01.png"
         }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": `https://mazayadc.com/blog/${params.slug}/`
+        "@id": `https://www.mazayadc.com/blog/${params.slug}`
       }
     };
 
@@ -250,12 +250,12 @@ export default async function BlogDetailPage({
       "name": "Mazaya Dental Center",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://mazayadc.com/MAZAYA logo Transparent 01.png"
+        "url": "https://www.mazayadc.com/MAZAYA logo Transparent 01.png"
       }
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://mazayadc.com/blog/${params.slug}/`
+      "@id": `https://www.mazayadc.com/blog/${params.slug}`
     }
   };
 

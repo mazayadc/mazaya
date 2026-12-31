@@ -7,11 +7,12 @@ export const metadata: Metadata = {
   title: 'Dental Health Blog | Mazaya Dental Center Bahrain',
   description: 'Expert dental health advice, patient guides, special treatment offers, and updates from specialists at Mazaya Dental Center in Isa Town, Bahrain.',
   alternates: {
-    canonical: '/blog',
+    canonical: 'https://www.mazayadc.com/blog',
   },
   openGraph: {
     title: 'Dental Health Blog | Mazaya Dental Center Bahrain',
     description: 'Expert dental health advice, patient guides, special treatment offers, and updates from specialists at Mazaya Dental Center in Isa Town, Bahrain.',
+    url: 'https://www.mazayadc.com/blog',
   },
 };
 

@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Braces and clear aligners for children, teens and adults at Mazaya Dental Center in Isa Town, Bahrain. Treatment is planned around your schedule and your family's.",
   alternates: {
-    canonical: "/departments/orthodontics",
+    canonical: "https://www.mazayadc.com/departments/orthodontics",
   },
   openGraph: {
     title: "Orthodontic Care That Fits in With Real Life | Mazaya Dental Center",
     description:
       "Braces and clear aligners for children, teens and adults at Mazaya Dental Center in Isa Town, Bahrain.",
-    url: "https://mazayadc.com/departments/orthodontics",
+    url: "https://www.mazayadc.com/departments/orthodontics",
     type: "website",
   },
 };
@@ -24,7 +24,7 @@ const jsonLd = {
   name: "Orthodontic Care That Fits in With Real Life",
   description:
     "Braces and clear aligners for children, teens and adults at Mazaya Dental Center in Isa Town, Bahrain.",
-  url: "https://mazayadc.com/departments/orthodontics",
+  url: "https://www.mazayadc.com/departments/orthodontics",
   about: {
     "@type": "MedicalProcedure",
     name: "Orthodontics",

@@ -19,12 +19,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: page.metaTitle,
     description: page.metaDescription,
     alternates: {
-      canonical: `/departments/${page.slug}`,
+      canonical: `https://www.mazayadc.com/departments/${page.slug}`,
     },
     openGraph: {
       title: `${page.h1} | Mazaya Dental Center`,
       description: page.metaDescription,
-      url: `https://mazayadc.com/departments/${page.slug}`,
+      url: `https://www.mazayadc.com/departments/${page.slug}`,
       type: "website",
     },
   };
@@ -39,7 +39,7 @@ export default function ServiceDepartmentPage({ params }: PageProps) {
     "@type": "MedicalWebPage",
     name: page.h1,
     description: page.metaDescription,
-    url: `https://mazayadc.com/departments/${page.slug}`,
+    url: `https://www.mazayadc.com/departments/${page.slug}`,
     about: {
       "@type": "MedicalProcedure",
       name: page.title,

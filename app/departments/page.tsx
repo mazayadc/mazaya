@@ -9,12 +9,13 @@ export const metadata: Metadata = {
   description:
     "Explore all dental specialties at Mazaya Dental Center in Bahrain — Orthodontics, Pedodontics, Implantology, Prosthodontics, Periodontics, and Endodontics. One-Day Dentistry available.",
   alternates: {
-    canonical: "/departments",
+    canonical: "https://www.mazayadc.com/departments",
   },
   openGraph: {
     title: "Dental Departments & Services | Mazaya Dental Center",
     description:
       "Explore 6 dental specialties at Mazaya Dental Center — Orthodontics, Implants, Root Canal, Children's Dentistry, Gum Care, and Prosthodontics in Isa Town, Bahrain.",
+    url: "https://www.mazayadc.com/departments",
   },
 };
 

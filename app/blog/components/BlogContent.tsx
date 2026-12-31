@@ -105,7 +105,7 @@ export default function BlogContent({ posts }: BlogContentProps) {
                   transition={{ duration: 0.3 }}
                 >
                   <Link 
-                    href={`/blog/${post.fields.slug}/`} 
+                    href={`/blog/${post.fields.slug}`} 
                     className="group block h-full"
                   >
                     <div className="bg-white p-7 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:border-emerald-200 transition-all duration-300 h-full flex flex-col justify-between relative overflow-hidden">

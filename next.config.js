@@ -11,6 +11,16 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'mazayadc.com' }],
+        destination: 'https://www.mazayadc.com/:path*',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

@@ -11,7 +11,7 @@ const inter = Inter({ subsets: ['latin'] });
 export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NODE_ENV === 'production'
-      ? 'https://mazayadc.com'
+      ? 'https://www.mazayadc.com'
       : 'http://localhost:3000'
   ),
   title: {
@@ -36,12 +36,12 @@ export const metadata: Metadata = {
   authors: [{ name: 'Mazaya Dental Center' }],
   creator: 'Mazaya Dental Center',
   alternates: {
-    canonical: '/',
+    canonical: 'https://www.mazayadc.com/',
   },
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://mazayadc.com',
+    url: 'https://www.mazayadc.com/',
     title: 'Mazaya Dental Center | Digital Dental Care in Bahrain',
     description: 'A fully digital dental practice in Isa Town, Bahrain offering One-Day Dentistry — crowns, bridges, and restorations in a single visit. Open 7 days a week.',
     siteName: 'Mazaya Dental Center',
@@ -74,9 +74,9 @@ const clinicJsonLd = {
   "@type": "Dentist",
   "name": "Mazaya Dental Center",
   "alternateName": "Mazaya EDC",
-  "url": "https://mazayadc.com",
-  "logo": "https://mazayadc.com/MAZAYA logo Transparent 01.png",
-  "image": "https://mazayadc.com/DSC02178.webp",
+  "url": "https://www.mazayadc.com/",
+  "logo": "https://www.mazayadc.com/MAZAYA logo Transparent 01.png",
+  "image": "https://www.mazayadc.com/DSC02178.webp",
   "description": "Mazaya Dental Center is a fully digital dental practice in Isa Town, Bahrain offering One-Day Dentistry, dental implants, orthodontics, and comprehensive oral care across 6 specialized departments.",
   "telephone": "+973 17777234",
   "email": "info@mazayadc.com",

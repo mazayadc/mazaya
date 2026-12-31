@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "dental tourism Bahrain",
   ],
   alternates: {
-    canonical: "/",
+    canonical: "https://www.mazayadc.com/",
   },
   verification: {
     google: "dDjP-IWTFzi3cISGiGwai0Vn44EShUC4MxUI9U8kyn0",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title: "Mazaya Dental Center | Digital Dental Care in Bahrain",
     description:
       "A fully digital dental practice in Isa Town, Bahrain offering One-Day Dentistry — crowns, bridges, and restorations in a single visit. Open 7 days a week.",
-    url: "https://mazayadc.com",
+    url: "https://www.mazayadc.com/",
     siteName: "Mazaya Dental Center",
     type: "website",
     images: [

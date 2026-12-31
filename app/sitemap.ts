@@ -2,11 +2,11 @@ import { MetadataRoute } from 'next';
 import { LOCAL_BLOG_POSTS } from '@/lib/blogData';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://mazayadc.com';
+  const baseUrl = 'https://www.mazayadc.com';
   const currentDate = new Date().toISOString();
 
   const blogUrls: MetadataRoute.Sitemap = LOCAL_BLOG_POSTS.map(post => ({
-    url: `${baseUrl}/blog/${post.slug}/`,
+    url: `${baseUrl}/blog/${post.slug}`,
     lastModified: post.date,
     changeFrequency: 'weekly',
     priority: 0.8,
@@ -20,13 +20,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/about/`,
+      url: `${baseUrl}/about`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/departments/`,
+      url: `${baseUrl}/departments`,
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.9,
@@ -68,14 +68,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/blog/`,
+      url: `${baseUrl}/blog`,
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     ...blogUrls,
     {
-      url: `${baseUrl}/contact/`,
+      url: `${baseUrl}/contact`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.9,

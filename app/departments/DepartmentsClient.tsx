@@ -9,6 +9,7 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/componen
 import { ArrowRight, X } from "lucide-react";
 import BookAppointmentModal from "@/components/BookAppointmentModal";
 import type { Department } from "@/lib/departments";
+import { departmentPagePaths } from "@/lib/servicePages";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 
 interface DepartmentsClientProps {
@@ -72,17 +73,11 @@ export default function DepartmentsClient({ departments }: DepartmentsClientProp
                 <p className="text-gray-600 text-sm leading-relaxed mb-6">{trans.description}</p>
               </div>
               <div>
-                {dept.id === 1 ? (
-                  <Button asChild variant="outline" size="sm" className="border-gray-300 text-primary">
-                    <Link href="/departments/orthodontics" onClick={(event) => event.stopPropagation()}>
-                      {t.departmentsPage.exploreServices} <ArrowRight className="ml-2 rtl:mr-2 rtl:ml-0 h-4 w-4" />
-                    </Link>
-                  </Button>
-                ) : (
-                  <Button variant="outline" size="sm" className="border-gray-300 text-primary flex items-center">
+                <Button asChild variant="outline" size="sm" className="border-gray-300 text-primary">
+                  <Link href={departmentPagePaths[dept.id]} onClick={(event) => event.stopPropagation()}>
                     {t.departmentsPage.exploreServices} <ArrowRight className="ml-2 rtl:mr-2 rtl:ml-0 h-4 w-4" />
-                  </Button>
-                )}
+                  </Link>
+                </Button>
               </div>
             </div>
           );
